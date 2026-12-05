@@ -1,0 +1,8 @@
+scenario_id,setup_type,players,mobs,shader_profile,duration_min,avg_fps,p99_frame_ms,avg_tps,max_tick_ms,alloc_mb_s,rtt_ms,light_updates_per_sec,pass_criteria
+P01,clean_single,10,20,LOW,10,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P02,clean_single,50,100,MEDIUM,30,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P03,clean_single,100,100,HIGH,30,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P04,modded_100plus,10,20,LOW,10,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P05,modded_100plus,50,100,MEDIUM,30,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P06,modded_100plus,100,100,HIGH,30,TBD,TBD,TBD,TBD,TBD,TBD,TBD,TPS>=20;FPS>=60
+P07,save_reload_disconnect,10,20,MEDIUM,10,TBD,TBD,TBD,TBD,TBD,TBD,TBD,ZERO_DESYNC

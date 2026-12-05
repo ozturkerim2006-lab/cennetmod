@@ -1,0 +1,77 @@
+{
+  "_meta_note": "Baslangic varsayimi degerleridir.",
+  "textures_resolution_px": "768x512",
+  "animated_sky_fps": 10,
+  "transitions_hour_angle_deg": {
+    "dawn": [
+      64,
+      80
+    ],
+    "dusk_night": [
+      176,
+      192
+    ]
+  },
+  "layers": [
+    {
+      "id": "dawn_sky",
+      "texture": "cennetmod:textures/sky/dawn.png",
+      "dimensions": [
+        "cennetmod:nur_krallik"
+      ],
+      "biomes": [
+        "*"
+      ],
+      "weather": "clear",
+      "min_y": 0,
+      "fog_sync_weight": 0.85
+    },
+    {
+      "id": "day_sky",
+      "texture": "cennetmod:textures/sky/day.png",
+      "dimensions": [
+        "cennetmod:nur_krallik"
+      ],
+      "biomes": [
+        "*"
+      ],
+      "weather": "clear",
+      "min_y": 0,
+      "fog_sync_weight": 0.9
+    },
+    {
+      "id": "dusk_sky",
+      "texture": "cennetmod:textures/sky/dusk.png",
+      "dimensions": [
+        "cennetmod:cennet_karanligi"
+      ],
+      "biomes": [
+        "*"
+      ],
+      "weather": "any",
+      "min_y": 0,
+      "fog_sync_weight": 0.95
+    },
+    {
+      "id": "night_sky",
+      "texture": "cennetmod:textures/sky/night.png",
+      "dimensions": [
+        "cennetmod:zifiri_bataklik"
+      ],
+      "biomes": [
+        "*"
+      ],
+      "weather": "any",
+      "min_y": -64,
+      "fog_sync_weight": 1.0
+    }
+  ],
+  "material_defaults": {
+    "base_texture_size_px": 32,
+    "filtering": "NEAREST_MIPMAP",
+    "emissive_strength": 1.0,
+    "emissive_bloom_contribution": 0.22,
+    "emissive_silent_fallback_if_unsupported": true,
+    "pbr_pom_enabled_default": false
+  }
+}

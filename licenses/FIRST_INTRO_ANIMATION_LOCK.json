@@ -1,0 +1,19 @@
+{
+  "FIRST_INTRO_ANIMATION_ID": "cennetmod:intro/first_arrival_v1",
+  "locked_source_entries": [
+    "src/main/java/com/cennetmod/AngelModel.java",
+    "src/main/java/com/cennetmod/ClientEvents.java",
+    "src/main/java/com/cennetmod/YarikAsasi.java"
+  ],
+  "sha256_checksum": "26931a682c728fc2beaaf5aede132ccab88842082ce3e6baa4a2d65daaebd6ee",
+  "duration_seconds": "ILK_BUILD_OLCUMU_ILE_DOLDURULACAK",
+  "frame_count": "ILK_BUILD_OLCUMU_ILE_DOLDURULACAK",
+  "playback_order": 0,
+  "immutable_rules": {
+    "allow_modify": false,
+    "allow_reschedule": false,
+    "allow_delete": false,
+    "allow_override_by_other_controller": false,
+    "allow_interrupt_by_combat_or_locomotion": false
+  }
+}

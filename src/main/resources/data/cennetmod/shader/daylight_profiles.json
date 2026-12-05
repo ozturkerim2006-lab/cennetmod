@@ -1,0 +1,69 @@
+{
+  "_meta_note": "Ayarlanabilir prototip baslangic varsayimidir.",
+  "pipeline_order": [
+    "EXPOSURE",
+    "WHITE_BALANCE",
+    "ACES_FITTED_TONEMAP",
+    "GAMMA_SRGB"
+  ],
+  "luminance_mip_scale": 0.0625,
+  "daylight_baseline": {
+    "sun_intensity_clear": 1.0,
+    "sun_intensity_overcast": 0.75,
+    "sun_intensity_rain": 0.65,
+    "white_balance_kelvin": 6500,
+    "exposure_ev_clear": -0.35,
+    "exposure_ev_overcast": 0.0,
+    "exposure_ev_bright_horizon": -0.7,
+    "exposure_clamp_ev": [
+      -1.0,
+      1.0
+    ],
+    "target_log_luminance": [
+      -2.0,
+      -1.5
+    ],
+    "exposure_adaptation_up_per_sec": 2.0,
+    "exposure_adaptation_down_per_sec": 1.0,
+    "bloom_threshold": 1.25,
+    "bloom_strength": 0.2,
+    "saturation_range": [
+      0.95,
+      1.05
+    ],
+    "contrast_range": [
+      1.02,
+      1.08
+    ],
+    "torch_hard_cutoff_manhattan_blocks": 4
+  },
+  "quality_presets": {
+    "LOW": {
+      "shadow_map": 0,
+      "volumetric_cloud": false,
+      "bloom": false,
+      "dof": false,
+      "motion_blur": false,
+      "taa": false,
+      "bloom_samples": 0
+    },
+    "MEDIUM": {
+      "shadow_map": 2048,
+      "volumetric_cloud": false,
+      "bloom": true,
+      "dof": false,
+      "motion_blur": false,
+      "taa": false,
+      "bloom_samples": 4
+    },
+    "HIGH": {
+      "shadow_map": 4096,
+      "volumetric_cloud": true,
+      "bloom": true,
+      "dof": false,
+      "motion_blur": false,
+      "taa": true,
+      "bloom_samples": 8
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_meta_note": "Baslangic varsayimi fizik degerleridir.",
+  "base_speed": 0.3,
+  "strafe_multiplier": 0.5,
+  "reverse_multiplier_when_z_le_0": 0.25,
+  "body_lean_clamp_degrees": 12.0,
+  "passenger_pitch_transfer": 0.5,
+  "driver_seat_offset": [
+    0.0,
+    -0.1,
+    0.0
+  ],
+  "passenger_seat_offsets": [
+    [
+      0.0,
+      0.0,
+      -0.85
+    ]
+  ],
+  "max_reconciliation_error_blocks": 0.45,
+  "bones": [
+    "root",
+    "body",
+    "wheel_fl",
+    "wheel_fr",
+    "wheel_rl",
+    "wheel_rr",
+    "steering",
+    "suspension",
+    "driver_seat"
+  ]
+}

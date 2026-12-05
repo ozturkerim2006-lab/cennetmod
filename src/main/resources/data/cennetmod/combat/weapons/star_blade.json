@@ -1,0 +1,23 @@
+{
+  "_meta_note": "Tum sayisal degerler ayarlanabilir baslangic varsayimidir.",
+  "weapon_id": "cennetmod:yildiz_kilici",
+  "handedness": "one",
+  "combo_attacks": [
+    "attack_01",
+    "attack_02",
+    "attack_03"
+  ],
+  "animation_id": "combat.attack.yildiz_kilici",
+  "attack_range": 3.0,
+  "angle_degrees": 100,
+  "upswing_ticks": 5,
+  "active_hit_ticks": 3,
+  "recovery_ticks": 8,
+  "damage_multiplier": 1.0,
+  "knockback": 0.35,
+  "stamina_cost": 12,
+  "roll_cancel_window_ticks": {
+    "allow_during_upswing_before_tick": 2,
+    "allow_during_recovery_after_tick": 3
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "_meta_note": "Baslangic varsayimi ekoloji ve olay degerleridir.",
+  "biome_id": "cennetmod:zifiri_bataklik",
+  "fog_visibility_blocks": [
+    18,
+    28
+  ],
+  "min_unseen_telegraph_ratio": 0.7,
+  "max_concurrent_fear_events_per_player": 1,
+  "max_active_regional_elites": 1,
+  "post_event_retreat_seconds": [
+    6.0,
+    10.0
+  ],
+  "creatures": [
+    {
+      "id": "swamp_caiman",
+      "habitat_radius": 24,
+      "group_size": [
+        2,
+        4
+      ],
+      "night_aggro_prob": 0.45,
+      "telegraph_sec": [
+        0.8,
+        1.4
+      ],
+      "telegraph_cues": [
+        "water_ripple",
+        "low_hiss",
+        "reed_sway"
+      ]
+    },
+    {
+      "id": "swamp_anaconda",
+      "habitat_radius": 28,
+      "group_size": [
+        1,
+        2
+      ],
+      "night_aggro_prob": 0.5,
+      "telegraph_sec": [
+        1.0,
+        1.5
+      ],
+      "telegraph_cues": [
+        "branch_rustle",
+        "shadow_coil",
+        "water_ripple"
+      ]
+    },
+    {
+      "id": "swamp_mudskipper",
+      "habitat_radius": 20,
+      "group_size": [
+        3,
+        6
+      ],
+      "night_aggro_prob": 0.35,
+      "telegraph_sec": [
+        0.8,
+        1.1
+      ],
+      "telegraph_cues": [
+        "mud_splash",
+        "chirp_sound"
+      ]
+    },
+    {
+      "id": "swamp_catfish",
+      "habitat_radius": 26,
+      "group_size": [
+        1,
+        3
+      ],
+      "night_aggro_prob": 0.4,
+      "telegraph_sec": [
+        0.9,
+        1.3
+      ],
+      "telegraph_cues": [
+        "bubble_plume",
+        "surface_wake"
+      ]
+    },
+    {
+      "id": "swamp_web_spider",
+      "habitat_radius": 18,
+      "group_size": [
+        1,
+        3
+      ],
+      "event_cooldown_sec": [
+        20,
+        45
+      ],
+      "web_distance_blocks": [
+        8,
+        18
+      ],
+      "telegraph_sec": [
+        0.8,
+        1.2
+      ],
+      "telegraph_cues": [
+        "silk_tremor",
+        "chitter_audio"
+      ]
+    },
+    {
+      "id": "swamp_lantern_moth",
+      "habitat_radius": 32,
+      "group_size": [
+        3,
+        6
+      ],
+      "light_cluster_distance_blocks": [
+        6,
+        14
+      ],
+      "disperse_after_dark_sec": [
+        3.0,
+        6.0
+      ],
+      "telegraph_cues": [
+        "bioluminescent_dust",
+        "wing_flutter"
+      ]
+    },
+    {
+      "id": "swamp_abyssal_elite",
+      "habitat_radius": 32,
+      "group_size": [
+        1,
+        1
+      ],
+      "attack_pattern_count": 3,
+      "inter_phase_window_sec": [
+        3.0,
+        5.0
+      ],
+      "telegraph_sec": [
+        1.1,
+        1.5
+      ],
+      "telegraph_cues": [
+        "deep_horn",
+        "fog_pulse",
+        "bioluminescent_sigil"
+      ]
+    }
+  ]
+}

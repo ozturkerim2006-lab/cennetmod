@@ -1,0 +1,31 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI - veriden degistirilebilir",
+  "health": 8,
+  "speed": 0.32,
+  "damage": 2,
+  "reach": 1.4,
+  "spiders_per_web_event": [
+    1,
+    3
+  ],
+  "web_distance_from_player": [
+    8,
+    18
+  ],
+  "web_event_cooldown_seconds": [
+    20,
+    45
+  ],
+  "night_aggression_chance": [
+    0.35,
+    0.55
+  ],
+  "telegraph_seconds": [
+    0.8,
+    1.5
+  ],
+  "retreat_seconds": [
+    6,
+    10
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI - veriden degistirilebilir",
+  "health": 24,
+  "speed": 0.2,
+  "damage": 5,
+  "reach": 2.0,
+  "habitat_radius": [
+    18,
+    32
+  ],
+  "group_size": [
+    1,
+    2
+  ],
+  "night_aggression_chance": [
+    0.35,
+    0.55
+  ],
+  "telegraph_seconds": [
+    0.8,
+    1.5
+  ],
+  "retreat_seconds": [
+    6,
+    10
+  ]
+}

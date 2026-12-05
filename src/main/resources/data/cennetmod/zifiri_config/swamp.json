@@ -1,0 +1,14 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI",
+  "habitat_radius": [18, 32],
+  "group": {"crocodile": [2,4], "anaconda": [1,2], "mud_skipper": [3,6]},
+  "night_aggression_chance": [0.35, 0.55],
+  "telegraph_seconds": [0.8, 1.5],
+  "retreat_seconds": [6, 10],
+  "max_fear_events_per_player": 1,
+  "web_event": {"cooldown_seconds": [20,45], "spiders": [1,3], "distance_from_player": [8,18]},
+  "moth": {"cluster_distance": [6,14], "disperse_seconds": [3,6]},
+  "fog_visibility": [18, 28],
+  "elite": {"attacks": [2,3], "phase_gap_seconds": [3,5], "max_active_per_region": 1},
+  "min_unseen_telegraph_ratio": 0.70
+}

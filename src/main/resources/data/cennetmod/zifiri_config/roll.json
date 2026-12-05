@@ -1,0 +1,10 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI",
+  "distance_blocks": 3.0,
+  "cooldown_seconds": 4.0,
+  "charges": 1,
+  "iframe_enabled": false,
+  "iframe_max_seconds_test_profile": 0.15,
+  "stamina_cost": 15,
+  "blocked_while_rolling": ["use_item", "jump", "swim"]
+}

@@ -1,0 +1,19 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI - zorunlu shader degeri degil, ayarlanabilir prototip",
+  "pipeline_order": ["exposure", "white_balance", "aces_fitted_tonemap", "gamma_srgb"],
+  "sun_intensity": {"clear": 1.00, "overcast": 0.75, "rain": 0.65},
+  "white_balance_kelvin_day": 6500,
+  "exposure_ev": {"clear": -0.35, "overcast": 0.0, "bright_horizon": -0.70, "clamp_min": -1.0, "clamp_max": 1.0},
+  "target_log_luminance": {"min": -2.0, "max": -1.5},
+  "adaptation_per_s": {"up": 2.0, "down": 1.0},
+  "luminance_mip_scale": "1/16",
+  "bloom": {"threshold": 1.25, "strength": 0.20, "samples_min": 4, "samples_max": 8},
+  "saturation": {"min": 0.95, "max": 1.05},
+  "contrast": {"min": 1.02, "max": 1.08},
+  "no_clipping_day_sky_and_white_surfaces": true,
+  "profiles": {
+    "low":    {"volumetric_cloud": false, "bloom": false, "dof": false, "motion_blur": false},
+    "medium": {"shadow_map": 2048},
+    "high":   {"shadow_map": 4096, "taa": true}
+  }
+}

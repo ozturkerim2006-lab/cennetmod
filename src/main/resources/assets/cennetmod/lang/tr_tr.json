@@ -22,5 +22,21 @@
   "entity.cennetmod.agac_gozu": "Ağaç Gözü",
   "entity.cennetmod.siyah_figur": "Siyah Figür",
   "entity.cennetmod.goksel_melek": "Göksel Melek",
-  "item.cennetmod.twin_kusarigama": "Twin Kusarigama (Çift Zincirli Orak)"
+  "item.cennetmod.twin_kusarigama": "Twin Kusarigama (Çift Zincirli Orak)",
+  "entity.cennetmod.timsah": "Bataklık Timsahı",
+  "item.cennetmod.timsah_spawn_egg": "Bataklık Timsahı Yumurtası",
+  "entity.cennetmod.anakonda": "Anakonda",
+  "item.cennetmod.anakonda_spawn_egg": "Anakonda Yumurtası",
+  "entity.cennetmod.camur_zipzipi": "Çamur Zıpzıpı",
+  "item.cennetmod.camur_zipzipi_spawn_egg": "Çamur Zıpzıpı Yumurtası",
+  "entity.cennetmod.ag_orumcegi": "Ağ Örümceği",
+  "item.cennetmod.ag_orumcegi_spawn_egg": "Ağ Örümceği Yumurtası",
+  "entity.cennetmod.yayin_baligi": "Yayın Balığı",
+  "item.cennetmod.yayin_baligi_spawn_egg": "Yayın Balığı Yumurtası",
+  "entity.cennetmod.guve": "Işık Güvesi",
+  "item.cennetmod.guve_spawn_egg": "Işık Güvesi Yumurtası",
+  "entity.cennetmod.bataklik_elit": "Bataklık Hâkimi",
+  "item.cennetmod.bataklik_elit_spawn_egg": "Bataklık Hâkimi Yumurtası",
+  "entity.cennetmod.pegasus": "Pegasus Arabası",
+  "item.cennetmod.pegasus_spawn_egg": "Pegasus Arabası Yumurtası"
 }

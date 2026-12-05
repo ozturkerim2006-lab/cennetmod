@@ -1,0 +1,20 @@
+{
+ "FIRST_INTRO_ANIMATION_ID": null,
+ "status": "UNRESOLVED",
+ "checksum_sha256": null,
+ "duration_s": null,
+ "frame_count": null,
+ "playback_order": null,
+ "reason": "Yuklenen iki jar'da animasyon dosyasi (anim/geo/intro) bulunmadi; ilk build'de cikarilip immutable kayit yazilmali.",
+ "rules": [
+  "degistirilmez",
+  "yeniden zamanlanmaz",
+  "silinmez",
+  "override edilmez",
+  "yeni controller'lar tarafindan kesilmez"
+ ],
+ "inspected_jars": {
+  "cennetmod-1_1.jar": "a5fcde382db79709dff276d0e79b9d4bd7ba0402d31280015c87fcca9af03160",
+  "cennetmod-1_1_0.jar": "b0530462569a555124d848ca99171b4fe73c0b48ffe82e86542c2cfbc21bb0cc"
+ }
+}

@@ -1,0 +1,2 @@
+{ "torch_contribution_by_manhattan_distance": {"0":14,"1":13,"2":12,"3":11},
+  "torch_contribution_d_ge_4": 0, "maxPropagationDistance": 3 }

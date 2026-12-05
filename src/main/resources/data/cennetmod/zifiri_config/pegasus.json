@@ -1,0 +1,8 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI",
+  "speed": 0.30, "strafe_factor": 0.50, "reverse_factor": 0.25,
+  "body_lean_clamp_deg": 12, "passenger_pitch_factor": 0.5,
+  "seat_offset": [0, -0.1, 0],
+  "bones": ["root","body","wheel_fl","wheel_fr","wheel_rl","wheel_rr","steering","suspension","driver_seat"],
+  "controllers": ["IDLE","DRIVE"]
+}

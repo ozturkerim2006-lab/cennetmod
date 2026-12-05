@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "cennetmod:zifiri_bataklik",
+  "spawners": {
+    "type": "cennetmod:camur_zipzipi",
+    "weight": 12,
+    "minCount": 3,
+    "maxCount": 6
+  }
+}

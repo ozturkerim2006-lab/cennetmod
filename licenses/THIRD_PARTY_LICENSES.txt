@@ -1,0 +1,8 @@
+THIRD_PARTY_LICENSES.txt
+Bu teslimde hicbir ucuncu taraf kod/model/texture/ses/animasyon kopyalanmadi veya paketlenmedi.
+Tum adaylar license_manifest.json'da DENY (kanit yok). Referans: Better Combat, Epic Fight,
+Complementary, BSL, Mowzie's Mobs, Born in Chaos (dogrudan kopyalama yasak).
+Reddedilen paketlerin gerekcesi: yeniden dagitim izni/lisans URL'si/SHA256 dogrulanamadi.
+Modrinth/CurseForge'da bulunmak yeniden dagitim izni degildir.
+Degisiklik notlari: yok (ucuncu taraf dosya degistirilmedi).
+Kaynak URL'leri: PDF'teki kaynak listesi; tek tek dogrulanmadi (ag kapali).

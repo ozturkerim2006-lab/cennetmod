@@ -1,0 +1,28 @@
+{
+  "_label": "BASLANGIC_VARSAYIMI - veriden degistirilebilir",
+  "health": 120,
+  "speed": 0.26,
+  "damage": 10,
+  "reach": 3.0,
+  "attacks_per_phase": [
+    2,
+    3
+  ],
+  "phase_gap_seconds": [
+    3,
+    5
+  ],
+  "max_active_per_region": 1,
+  "night_aggression_chance": [
+    0.35,
+    0.55
+  ],
+  "telegraph_seconds": [
+    0.8,
+    1.5
+  ],
+  "retreat_seconds": [
+    6,
+    10
+  ]
+}

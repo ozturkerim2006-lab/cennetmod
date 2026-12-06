@@ -45,7 +45,7 @@ public class YayinBaligiEntity extends TelegraphMob {
         this.goalSelector.addGoal(5, new net.minecraft.world.entity.ai.goal.RandomSwimmingGoal(this, 1.0D, 40));
     }
 
-    @Override public boolean canBreatheUnderwater() { return true; }
+    @Override protected int decreaseAirSupply(int air) { return air; }
     @Override public boolean isPushedByFluid() { return false; }
 
     @Override

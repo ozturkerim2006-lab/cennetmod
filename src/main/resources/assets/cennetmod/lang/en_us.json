@@ -38,5 +38,7 @@
   "item.cennetmod.camur_ziplagi_spawn_egg": "Çamur Zıpzıpı Yumurtası",
   "item.cennetmod.ag_orumcegi_spawn_egg": "Ağ Örümceği Yumurtası",
   "item.cennetmod.bataklik_guvesi_spawn_egg": "Bataklık Güvesi Yumurtası",
-  "item.cennetmod.zifiri_elit_spawn_egg": "Zifiri Elit Yumurtası"
+  "item.cennetmod.zifiri_elit_spawn_egg": "Zifiri Elit Yumurtası",
+  "entity.cennetmod.v12_ag_orumcegi": "Ağ Örümceği",
+  "item.cennetmod.v12_ag_orumcegi_spawn_egg": "Ağ Örümceği Yumurtası"
 }

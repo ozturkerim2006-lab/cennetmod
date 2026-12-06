@@ -36,7 +36,7 @@ public final class CennetV12Registry {
             BATAKLIK_KAYMANI = EntityType.Builder.of(BataklikKaymaniEntity::new, MobCategory.MONSTER).sized(1.3F, 0.75F).build("bataklik_kaymani");
             BATAKLIK_ANAKONDASI = EntityType.Builder.of(BataklikAnakondasiEntity::new, MobCategory.MONSTER).sized(1.1F, 0.55F).build("bataklik_anakondasi");
             CAMUR_ZIPLAGI = EntityType.Builder.of(CamurZiplagiEntity::new, MobCategory.MONSTER).sized(0.65F, 0.65F).build("camur_ziplagi");
-            AG_ORUMCEGI = EntityType.Builder.of(AgOrumcegiEntity::new, MobCategory.MONSTER).sized(0.55F, 0.45F).build("ag_orumcegi");
+            AG_ORUMCEGI = EntityType.Builder.of(AgOrumcegiEntity::new, MobCategory.MONSTER).sized(0.55F, 0.45F).build("v12_ag_orumcegi");
             BATAKLIK_GUVESI = EntityType.Builder.of(BataklikGuvesiEntity::new, MobCategory.AMBIENT).sized(0.5F, 0.5F).build("bataklik_guvesi");
             ZIFIRI_ELIT = EntityType.Builder.of(ZifiriElitEntity::new, MobCategory.MONSTER).sized(1.3F, 2.8F).build("zifiri_elit");
 
@@ -45,7 +45,7 @@ public final class CennetV12Registry {
             h.register(rl("bataklik_kaymani"), BATAKLIK_KAYMANI);
             h.register(rl("bataklik_anakondasi"), BATAKLIK_ANAKONDASI);
             h.register(rl("camur_ziplagi"), CAMUR_ZIPLAGI);
-            h.register(rl("ag_orumcegi"), AG_ORUMCEGI);
+            h.register(rl("v12_ag_orumcegi"), AG_ORUMCEGI);
             h.register(rl("bataklik_guvesi"), BATAKLIK_GUVESI);
             h.register(rl("zifiri_elit"), ZIFIRI_ELIT);
         });
@@ -65,7 +65,7 @@ public final class CennetV12Registry {
             h.register(rl("bataklik_kaymani_spawn_egg"), KAYMAN_EGG);
             h.register(rl("bataklik_anakondasi_spawn_egg"), ANAKONDA_EGG);
             h.register(rl("camur_ziplagi_spawn_egg"), ZIPLAK_EGG);
-            h.register(rl("ag_orumcegi_spawn_egg"), AG_ORUMCEGI_EGG);
+            h.register(rl("v12_ag_orumcegi_spawn_egg"), AG_ORUMCEGI_EGG);
             h.register(rl("bataklik_guvesi_spawn_egg"), GUVE_EGG);
             h.register(rl("zifiri_elit_spawn_egg"), ELIT_EGG);
         });

@@ -1,17 +1,8 @@
 {
-  "_meta_note": "Baslangic varsayimi degerleridir.",
-  "ability_id": "cennetmod:combat_roll",
   "distance_blocks": 3.0,
   "cooldown_seconds": 4.0,
   "charges": 1,
-  "blocked_states": [
-    "USING_ITEM",
-    "JUMPING_AIRBORNE",
-    "SWIMMING"
-  ],
-  "iframe_enabled_default": false,
-  "test_profile_max_iframe_seconds": 0.15,
-  "stamina_cost": 18,
-  "exhaustion_cost": 0.25,
-  "allow_attack_cancel_in_explicit_window_only": true
+  "iframe_default": false,
+  "test_max_iframe_seconds": 0.15,
+  "stamina_cost": 18
 }

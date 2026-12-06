@@ -190,4 +190,18 @@ void main() {
 
     vec3 filmic = acesFitted(graded * (1.10 + 0.14 * str));
     fragColor = vec4(clamp(mix(centerCol, filmic, str), 0.0, 1.0), 1.0);
+
+    // CENNET_V12_DAYLIGHT_CLAMP: exposure -> white balance 6500K -> ACES tonemap -> anti-clipping
+    vec3 v12c = fragColor.rgb;
+    float v12Luma = dot(v12c, vec3(0.2126, 0.7152, 0.0722));
+    float v12DayMask = smoothstep(0.28, 0.85, v12Luma);
+    float v12EV = mix(0.0, -0.32, v12DayMask);
+    v12c *= exp2(clamp(v12EV, -1.0, 1.0));
+    v12c *= vec3(1.00, 1.00, 0.99);
+    v12c = clamp((v12c * (2.51 * v12c + 0.03)) / (v12c * (2.43 * v12c + 0.59) + 0.14), 0.0, 0.96);
+    float v12L2 = dot(v12c, vec3(0.2126, 0.7152, 0.0722));
+    v12c = mix(vec3(v12L2), v12c, 0.97);
+    v12c = clamp((v12c - 0.5) * 1.04 + 0.5, 0.0, 0.97);
+    fragColor = vec4(mix(fragColor.rgb, v12c, v12DayMask * 0.85), fragColor.a);
+
 }

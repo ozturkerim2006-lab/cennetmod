@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "pegasus_carriage",
+  "resolution": {
+    "width": 64,
+    "height": 32
+  },
+  "elements": [
+    {
+      "name": "root_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "body_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wheel_fl_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wheel_fr_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wheel_rl_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wheel_rr_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "steering_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "suspension_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "driver_seat_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wing_l_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "wing_r_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "horse_head_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "reins_box",
+      "from": [
+        -2,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "outliner": [
+    {
+      "name": "root",
+      "uuid": "00000000-0000-4000-8000-000000000000",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "body",
+      "uuid": "00000000-0000-4000-8000-000000000001",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wheel_fl",
+      "uuid": "00000000-0000-4000-8000-000000000002",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wheel_fr",
+      "uuid": "00000000-0000-4000-8000-000000000003",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wheel_rl",
+      "uuid": "00000000-0000-4000-8000-000000000004",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wheel_rr",
+      "uuid": "00000000-0000-4000-8000-000000000005",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "steering",
+      "uuid": "00000000-0000-4000-8000-000000000006",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "suspension",
+      "uuid": "00000000-0000-4000-8000-000000000007",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "driver_seat",
+      "uuid": "00000000-0000-4000-8000-000000000008",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wing_l",
+      "uuid": "00000000-0000-4000-8000-000000000009",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "wing_r",
+      "uuid": "00000000-0000-4000-8000-000000000010",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "horse_head",
+      "uuid": "00000000-0000-4000-8000-000000000011",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    },
+    {
+      "name": "reins",
+      "uuid": "00000000-0000-4000-8000-000000000012",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "children": []
+    }
+  ]
+}

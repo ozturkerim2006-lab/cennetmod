@@ -1,0 +1,18 @@
+{
+  "weapon_id": "cennetmod:default_melee",
+  "handedness": "one",
+  "combo_attacks": [
+    "attack_01",
+    "attack_02",
+    "attack_03"
+  ],
+  "animation_id": "cennetmod:combat.attack.default_melee",
+  "attack_range": 3.0,
+  "angle_degrees": 100,
+  "upswing_ticks": 5,
+  "active_hit_ticks": 3,
+  "recovery_ticks": 8,
+  "damage_multiplier": 1.0,
+  "knockback": 0.35,
+  "stamina_cost": 12
+}

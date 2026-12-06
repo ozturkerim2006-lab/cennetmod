@@ -1,19 +1,27 @@
 {
   "FIRST_INTRO_ANIMATION_ID": "cennetmod:intro/first_arrival_v1",
-  "locked_source_entries": [
+  "detected_symbols": [
+    "AngelSoldier.java::YarikAsasi",
+    "CennetMod.java::YarikAsasi",
+    "ClientEvents.java::YarikAsasi",
+    "GokselMelekBoss.java::ANIM_INTRO",
+    "GokselMelekModel.java::ANIM_INTRO",
+    "GokselMelekRenderer.java::ANIM_INTRO",
+    "NurKarti.java::YarikAsasi",
+    "NurSistemi.java::YarikAsasi",
+    "NurSistemi.java::sinematikAnimasyonTick",
+    "OzelEfektSistemi.java::YarikAsasi",
+    "YarikAsasi.java::YarikAsasi"
+  ],
+  "locked_files": [
     "src/main/java/com/cennetmod/AngelModel.java",
     "src/main/java/com/cennetmod/ClientEvents.java",
     "src/main/java/com/cennetmod/YarikAsasi.java"
   ],
   "sha256_checksum": "26931a682c728fc2beaaf5aede132ccab88842082ce3e6baa4a2d65daaebd6ee",
-  "duration_seconds": "ILK_BUILD_OLCUMU_ILE_DOLDURULACAK",
-  "frame_count": "ILK_BUILD_OLCUMU_ILE_DOLDURULACAK",
   "playback_order": 0,
-  "immutable_rules": {
-    "allow_modify": false,
-    "allow_reschedule": false,
-    "allow_delete": false,
-    "allow_override_by_other_controller": false,
-    "allow_interrupt_by_combat_or_locomotion": false
-  }
+  "duration_seconds": "ILK_CANLI_TESTTE_OLCULECEK",
+  "frame_count": "ILK_CANLI_TESTTE_OLCULECEK",
+  "immutable": true,
+  "checked_at": "2026-12-06T08:22:51Z"
 }

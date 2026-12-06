@@ -29,9 +29,53 @@
     []
   ],
   "spawners": {
-    "monster": [],
+    "monster": [
+      {
+        "type": "cennetmod:camur_avcisi",
+        "weight": 22,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "cennetmod:bataklik_kaymani",
+        "weight": 18,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "cennetmod:bataklik_anakondasi",
+        "weight": 12,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "cennetmod:camur_ziplagi",
+        "weight": 26,
+        "minCount": 3,
+        "maxCount": 6
+      },
+      {
+        "type": "cennetmod:ag_orumcegi",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "cennetmod:zifiri_elit",
+        "weight": 2,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
     "creature": [],
-    "ambient": [],
+    "ambient": [
+      {
+        "type": "cennetmod:bataklik_guvesi",
+        "weight": 30,
+        "minCount": 3,
+        "maxCount": 6
+      }
+    ],
     "axolotls": [],
     "underground_water_creature": [],
     "water_creature": [],

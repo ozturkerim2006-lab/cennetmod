@@ -1,25 +1,9 @@
-THIRD_PARTY_LICENSES.txt - CennetMod
-Kontrol Tarihi (UTC): 2026-12-05T15:00:57Z
-Politika: Zero-Copy Original Build (Sifir kopyalanmis ucuncu taraf kod/asset)
-
-1. DAHIL EDILEN UCUNCU TARAF PAKETLER (ALLOW):
-   - Yok (0 paket). Tum yeni Java siniflari, JSON semalari, shader cekirdegi
-     ve test betikleri bu proje icin sifirdan ozgun olarak uretilmistir.
-
-2. REDDEDILEN PAKETLER (DENY) VE GEREKCELERI:
-   - Better Combat: All Rights Reserved.
-   - Epic Fight: Kod GPL, ancak model/texture/ses/animasyon varliklari ARR.
-   - Complementary Reimagined & BSL Shaders: Ozel / ARR.
-   - Mowzie's Mobs, Born in Chaos, Grimdark Samurai, Immersive Vehicles: ARR / serbest degil.
-   - MakeUp Ultra Fast, GeckoLib, AzureLib, Player Animator/PAL, Combat Roll,
-     Sildur's, Nuit, 3D Item Models, Pommel, Alex's Mobs, The Graveyard,
-     Cosy Critters: Kesin dosya URL, SHA256, ayri asset lisansi ve platform
-     begeni orani canli dogrulanmadigindan DENY olarak isaretlendi.
-
-3. ATTRIBUTION TABLOSU VE DEGISIKLIK NOTLARI:
-   - Gelecekte MIT, Apache-2.0 veya LGPL lisansli bir paket ALLOW ile eklenirse:
-     * MIT telif ve izin metni korunacak,
-     * Apache-2.0 LICENSE ve NOTICE dosyalari eklenecek,
-     * GPL/LGPL yukumlulukleri yerine getirilecektir.
-   - Mevcut assets/minecraft/textures/gui/ override dosyalari dagitim oncesi
-     Mojang piksel turevi icermedigi dogrulanarak gerekirse sifirdan cizilmelidir.
+THIRD_PARTY_LICENSES.txt — Cennet Mod 1.2.0
+Tarih (UTC): 2026-12-06T08:22:51Z
+Politika: Zero-Copy Original Build.
+- Harici modlardan (Better Combat, Epic Fight, Player Animator/PAL, Combat Roll,
+  BSL, Complementary, Alex's Mobs, The Graveyard, Mowzie's Mobs, Born in Chaos,
+  Grimdark Samurai, Immersive Vehicles) hicbir kod, model, texture, ses veya shader
+  kopyalanmamistir (tum adaylar DENY).
+- Tum yeni 1.2.0 siniflari, JSON veri dosyalari, 32x32 dokular ve .bbmodel kaynaklari
+  sifirdan ozgun olarak uretilmistir.

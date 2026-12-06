@@ -1,0 +1,23 @@
+CENNET KARANLIGI v1.3.1 - UYGULANAN GERCEK KARAKTER MODELLERI VE DOKULARI
+
+1. AngelModel 256x256 Tam UV-Uyumlu Yeni Karakter Dokulari (AngelModel.java KILITLI VE DOKUNULMADI):
+   - melek_asker.png: Beyaz-altin katmanli melek zirhi, koyu sac, parlayan altin hale, tuylu beyaz kanatlar
+   - goksel_melek.png: Serafim altin-fildisi ve kraliyet mavisi zirh, altin tac ve altin tuylu kanatlar
+   - dogu_savasci.png: Kizil-siyah lake samuray zirhi, altin kabuto/sorguc ve omuzluklar
+   - bati_muhafiz.png: Kobalt mavisi ve gumus-beyaz kraliyet muhafiz zirhi
+   - orman_elfi.png: Zumrut yosun-yesili yaprak zirh, altin-yesil sac, sivri kulak, yay ve sadak
+   - yuksek_elf.png: Fildisi-kizil-altin kraliyet elf cubbesi, uzun beyaz sac, altin tac
+   - siyah_figur.png: Obsidyen siyah + parlayan mor ametist runlu golge/dusus melegi
+   - camur_yaratigi.png, bataklik_koylusu.png, agac_gozu.png, pegasus_arabasi.png
+
+2. Yenilenen 3D Java Modelleri ve Rendererlari:
+   - GokselMelekRenderer.java: Faz 1 Altin Serafim (goksel_melek_boss.png) -> Faz 2 Mor-Siyah Void Serafim (goksel_melek_boss_p2.png) otomatik gecisi + 6 katmanli tuylu kanatlar
+   - CamurGolemModel.java + YeniMobRenderers.java: CamurYaratigi icin iri yosunlu bataklik golemi 3D modeli + SiyahFigur ve AgacGozu icin duzeltilmis 64x64 UV dokulari
+   - PegasusModel.java & PegasusCarriageModel.java + 128x128 doku: Kanatli beyaz Pegasus ati (4 hareketli bacak, kanat, yele, boyun/bas) + kubbeli, fenerli, altin parmakli tekerlekli mor-altin kraliyet arabasi
+   - BataklikElitModel.java: Dallanan agac boynuzlu yosunlu bataklik eliti
+   - AgOrumcegiModel.java: Sirtinda 3D mor ametist kristal dikenli obsidyen orumcek
+   - TimsahModel.java: Uzun ceneli ve sirt pullu bataklik timsahi
+   - Tum 32x32 efsanevi silah dokulari (yildiz_kilici, twin_kusarigama, yarik_asasi, yildiz_kristali)
+
+3. FIRST_INTRO_ANIMATION_ID Korumasi:
+   - AngelModel.java, ClientEvents.java ve YarikAsasi.java hic degistirilmedi; SHA-256 kilidi dogrulandi.
